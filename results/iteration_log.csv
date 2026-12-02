@@ -1,0 +1,7 @@
+step,change,windows_total,windows_correct,notes
+1,"Added scan_small1, scan_small2, normal_extra1; features syns/unique_ports/port_ratio",68,64,"3 false alarms (normal_multiport x2, real_browse x1) and 1 miss (scan_small2)"
+2,"Added answered feature",68,66,"normal_multiport 0/2"
+3,"Added normal_multiport2",69,68,"normal_multiport 1/2"
+4,"Added normal_multiport3",72,72,"all files correct; test_scan_open (open-port scan) still missed"
+5,"Added scan_open_a and rst_ratio; raw counts kept",81,72,"scan_open_a 0/9; tree split on syns<=11; test_scan_open still missed"
+6,"Dropped syns and unique_ports (ratio features only)",81,72,"scan_open_a 0/9 (only open-port file); tree uses rst_ratio; test_scan_open caught"

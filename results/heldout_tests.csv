@@ -1,0 +1,12 @@
+file,expected,syns,unique_ports,port_ratio,answered,rst_ratio,verdict
+test_scan_open,scan,10,10,1.0,1.0,1.0,scan
+test_scan_connect,scan,200,200,1.0,0.0,0.0,scan
+test_scan_slow8,scan,6,6,1.0,0.0,0.0,scan
+test_scan_slow8,scan,8,8,1.0,0.0,0.0,scan
+test_scan_slow8,scan,7,7,1.0,0.0,0.0,scan
+test_scan_slow8,scan,4,4,1.0,0.0,0.0,scan
+test_scan_slow8,scan,4,4,1.0,0.0,0.0,scan
+test_scan_slow8,scan,4,4,1.0,0.0,0.0,scan
+test_normal_mixed,normal,38,3,0.079,1.0,0.0,normal
+test_normal_mixed,normal,98,3,0.031,1.0,0.0,normal
+test_normal_mixed,normal,21,3,0.143,1.0,0.0,normal
